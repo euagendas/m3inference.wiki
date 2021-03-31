@@ -1,0 +1,35 @@
+m3 supports the following languages:
+
+ar - Arabic
+bg - Bulgarian
+bs - Bosnian
+cs - Czech
+cy - Welsh
+da - Danish
+de - German
+el - Greek
+en - English
+es - Spanish
+et - Estonian
+eu - Basque
+fi - Finnish
+fr - French
+ga - Irish
+hr - Croatian
+hu - Hungarian
+is - Icelandic
+it - Italian
+lt - Lithuanian
+lv - Latvian
+mt - Maltese
+nl - Dutch
+no - Norwegian
+pl - Polish
+pt - Portuguese
+rm - Romansh
+ro - Romanian
+ru - Russian
+sk - Slovak
+sl - Slovenian
+tr - Turkish
+un - Unknown
